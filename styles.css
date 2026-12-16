@@ -132,6 +132,7 @@ ol.nums li{padding:5px 0}
 .mail{font-weight:600;font-size:clamp(20px,2.6vw,28px);letter-spacing:-.03em;overflow-wrap:anywhere}
 .mail a{text-decoration:none}
 .big-mail .btn{margin-top:24px}
+.big-mail .mail{margin-top:8px}
 
 /* cta + footer */
 .cta{background:var(--alt);padding-block:110px;text-align:center}
