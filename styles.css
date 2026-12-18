@@ -345,3 +345,9 @@ footer{background:var(--deep);color:#8a9099;font-size:13px;padding-block:0 40px}
  .toast.t2{right:-36px;top:auto;bottom:-96px}
 }
 @media(min-width:1061px) and (max-width:1240px){.toast.t1{left:-24px}.toast.t2{right:0}}
+
+/* v7: real photo */
+.photo{margin:48px auto 0;max-width:1080px;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px light-dark(rgba(16,18,20,.16),rgba(0,0,0,.5));aspect-ratio:21/9}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.photo+.split2{margin-top:20px}
+@media(max-width:900px){.photo{aspect-ratio:4/3;border-radius:22px;margin-top:36px}}
