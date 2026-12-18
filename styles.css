@@ -356,3 +356,11 @@ footer{background:var(--deep);color:#8a9099;font-size:13px;padding-block:0 40px}
 .photo{position:relative;box-shadow:none}
 .photo img{opacity:.88;filter:saturate(.85)}
 .photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 45%,var(--alt) 100%),linear-gradient(90deg,var(--alt) 0%,transparent 12%,transparent 88%,var(--alt) 100%)}
+
+/* v9: doorway full-stop logo */
+.logo{flex-direction:column;align-items:flex-start;gap:0;line-height:1}
+.logo .wm{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;font-size:25px;letter-spacing:-.045em;display:flex;align-items:baseline;color:light-dark(#14213D,#f2f3f5)}
+.logo .wm svg{width:.4em;height:.64em;margin-left:.05em;fill:#FCA311}
+.logo small{font-size:9.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-top:4px;color:var(--soft)}
+.foot .logo .wm{color:#f2f3f5}
+.foot .logo small{color:#aab0b8}
