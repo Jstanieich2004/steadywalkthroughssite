@@ -194,3 +194,62 @@ footer{background:var(--deep);color:#8a9099;font-size:13px;padding-block:0 40px}
 .legal .eff{color:var(--soft);font-size:15px}
 .legal ul{padding-left:22px}
 .legal li{margin-bottom:10px}
+
+/* walkthrough standard */
+.qlist{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:q}
+.qlist li{counter-increment:q;background:var(--card);border-radius:24px;padding:28px 28px 30px;position:relative}
+.qlist li::before{content:"";display:block;width:34px;height:34px;border-radius:50%;background:light-dark(#e3f5f2,#123a36);margin-bottom:16px}
+.qlist li::after{content:"";position:absolute;left:39px;top:39px;width:12px;height:6px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg)}
+.qlist b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:6px;line-height:1.3}
+.qlist span{color:var(--soft);font-size:15px}
+
+/* results sheet */
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.res .check{margin-top:8px}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 30px 60px light-dark(rgba(16,18,20,.1),rgba(0,0,0,.45))}
+.sheet-top{display:flex;align-items:center;gap:6px;padding:12px 16px;background:var(--alt);border-bottom:1px solid var(--line);font-size:13px;color:var(--soft)}
+.sheet-top i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.sheet-top span{margin-left:8px;font-weight:600}
+.sheet-grid>div{display:grid;grid-template-columns:78px minmax(0,1.5fr) minmax(0,1fr) 78px;gap:10px;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.sheet-grid .sh{font-size:12px;font-weight:600;color:var(--soft);background:light-dark(#fafbfb,#181b1e)}
+.st{font-style:normal;font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;display:inline-block}
+.st.ok{background:light-dark(#e3f5f2,#123a36);color:var(--accent)}
+.st.done{background:var(--alt);color:var(--soft)}
+.sheet small{display:block;padding:10px 16px 14px;font-size:12px;color:var(--soft)}
+
+/* price comparison */
+.compare{max-width:900px;margin:64px auto 0}
+.compare h3{font-size:28px;letter-spacing:-.03em}
+.sub2{color:var(--soft);max-width:56ch;margin:0 auto 28px}
+.ctable{background:var(--card);border-radius:24px;overflow:hidden}
+.cr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.2fr);gap:16px;padding:18px 28px;border-bottom:1px solid var(--line);font-size:16px;align-items:center}
+.cr:last-child{border-bottom:0}
+.cr>span:first-child{font-weight:600}
+.cr>span:nth-child(2){color:var(--soft)}
+.cr b{color:var(--accent);font-weight:600}
+.ch{font-size:13px;font-weight:600;color:var(--soft)}
+.ch>span:last-child{color:var(--accent)}
+
+/* free guide */
+.gcard{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:64px;align-items:center}
+.gcover{aspect-ratio:3/4;border-radius:18px;background:linear-gradient(160deg,#0e7c74,#101214 75%);color:#f2f3f5;padding:32px 28px;display:flex;flex-direction:column;box-shadow:0 30px 60px rgba(16,18,20,.25);transform:rotate(-3deg);max-width:320px;justify-self:center;width:100%}
+.gcover span{font-size:13px;font-weight:600;color:var(--mint)}
+.gcover b{font-size:clamp(30px,3.6vw,42px);line-height:1.02;letter-spacing:-.04em;margin-top:auto}
+.gcover i{font-style:normal;color:#c4c9d0;font-size:15px;margin-top:12px;line-height:1.35}
+.row.left{justify-content:flex-start}
+.sub3{font-size:14px;color:var(--soft);margin:14px 0 0}
+
+@media(max-width:900px){
+ .qlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .res,.gcard{grid-template-columns:minmax(0,1fr);gap:40px}
+ .gcover{max-width:240px}
+ .cr{padding:16px 18px;font-size:15px;gap:12px}
+}
+@media(max-width:560px){
+ .qlist{grid-template-columns:minmax(0,1fr)}
+ .sheet-grid>div{grid-template-columns:64px minmax(0,1fr) 70px;font-size:13px;padding:12px}
+ .sheet-grid>div>span:nth-child(3){display:none}
+ .cr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:4px}
+ .cr>span:first-child{grid-column:1/-1;font-size:13px;color:var(--soft)}
+ .ch>span:first-child{display:none}
+}
