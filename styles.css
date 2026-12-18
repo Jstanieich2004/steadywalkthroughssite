@@ -329,3 +329,19 @@ footer{background:var(--deep);color:#8a9099;font-size:13px;padding-block:0 40px}
 .toast.t2{right:-240px;top:170px}
 @media(max-width:1240px){.toast.t1{left:-150px;top:-60px}.toast.t2{right:-160px;top:-20px}}
 @media(max-width:1060px){.toast{display:none}}
+
+/* ===== v6: split hero on wide screens (visual above the fold) ===== */
+@media(min-width:1061px){
+ .hero{padding-block:84px 96px;text-align:left}
+ .hero .wrap.hero-in{max-width:1080px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:56px;justify-items:start;align-items:start}
+ .hero-in>*:not(.stage){grid-column:1}
+ .hero-in>.stage{grid-column:2;grid-row:1/span 5;align-self:center;margin-top:0;width:100%}
+ .hero h1{font-size:clamp(46px,4.2vw,60px);max-width:none}
+ .hero .lead{margin-inline:0;max-width:34ch}
+ .hero .row,.hero .pills{justify-content:flex-start}
+ .hero .pills{max-width:540px}
+ .stage .cal{border-radius:28px;border-bottom:1px solid var(--line);padding:28px 28px 20px;transform:none!important}
+ .toast.t1{left:-48px;top:-40px}
+ .toast.t2{right:-36px;top:auto;bottom:-96px}
+}
+@media(min-width:1061px) and (max-width:1240px){.toast.t1{left:-24px}.toast.t2{right:0}}
