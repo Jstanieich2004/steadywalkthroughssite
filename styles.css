@@ -351,3 +351,8 @@ footer{background:var(--deep);color:#8a9099;font-size:13px;padding-block:0 40px}
 .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .photo+.split2{margin-top:20px}
 @media(max-width:900px){.photo{aspect-ratio:4/3;border-radius:22px;margin-top:36px}}
+
+/* v8: softly faded photo */
+.photo{position:relative;box-shadow:none}
+.photo img{opacity:.88;filter:saturate(.85)}
+.photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 45%,var(--alt) 100%),linear-gradient(90deg,var(--alt) 0%,transparent 12%,transparent 88%,var(--alt) 100%)}
