@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
 <header class="site">
@@ -30,12 +30,15 @@
   <div class="ccard">
     <h2>Email us</h2>
     <p>Ask anything, or tell us about your company and the area you cover.</p>
-    <a class="mail" href="mailto:josh@steadywalkthroughs.com?subject=Question%20about%20walkthroughs">josh@steadywalkthroughs.com</a>
+    <p class="addr"><b>josh@steadywalkthroughs.com</b> <button class="copy" type="button" data-copy="josh@steadywalkthroughs.com">Copy</button></p>
+    <p class="via">Write to us with:</p>
+    <div class="mrow"><a class="mbtn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josh@steadywalkthroughs.com&amp;su=Question%20about%20walkthroughs" target="_blank" rel="noopener">Gmail</a><a class="mbtn" href="https://outlook.live.com/mail/0/deeplink/compose?to=josh@steadywalkthroughs.com&amp;subject=Question%20about%20walkthroughs" target="_blank" rel="noopener">Outlook</a><a class="mbtn" href="mailto:josh@steadywalkthroughs.com?subject=Question%20about%20walkthroughs">Mail app</a></div>
   </div>
   <div class="ccard">
     <h2>Free building list</h2>
     <p>Email your towns or zip codes and we'll send back 10 office buildings there, with who manages each one. Free, within 2 business days.</p>
-    <a class="mail" href="mailto:josh@steadywalkthroughs.com?subject=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20">Ask for my list</a>
+    <p class="via">Ask for your list with:</p>
+    <div class="mrow"><a class="mbtn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josh@steadywalkthroughs.com&amp;su=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20" target="_blank" rel="noopener">Gmail</a><a class="mbtn" href="https://outlook.live.com/mail/0/deeplink/compose?to=josh@steadywalkthroughs.com&amp;subject=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20" target="_blank" rel="noopener">Outlook</a><a class="mbtn" href="mailto:josh@steadywalkthroughs.com?subject=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20">Mail app</a></div>
   </div>
 </div>
 <p class="who"><b>Who you'll talk to.</b> Steady Walkthroughs is a small, owner-run business. The person you talk to is the person responsible for your results.</p>
@@ -46,5 +49,10 @@
     <p><a href="mailto:josh@steadywalkthroughs.com">josh@steadywalkthroughs.com</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · © 2026 Steady Walkthroughs</p>
   </div>
 </footer>
+<script>
+{
+for(const b of document.querySelectorAll('.copy'))b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',2000)});
+}
+</script>
 </body>
 </html>
