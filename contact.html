@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact us | Steady Walkthroughs</title>
-<meta name="description" content="Contact Steady Walkthroughs: book a 15-minute call, email us, or ask for a free list of office buildings in your area.">
+<meta name="description" content="Contact Steady Walkthroughs: send a message or book a 15-minute call.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=17">
+<link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
 <header class="site">
@@ -20,38 +20,56 @@
 </header>
 <main class="contact wrap">
 <h1>Contact us</h1>
-<p class="lead">Questions about walkthroughs, pricing or your area? Pick whichever is easiest for you.</p>
-<div class="cgrid">
-  <div class="ccard main">
-    <h2>Book a 15-minute call</h2>
-    <p>We'll look at your area, the buildings you want, and whether a pilot fits.</p>
-    <a class="btn" href="https://calendar.app.google/M3rCJ2kThUYxSBHW8" target="_blank" rel="noopener">Pick a time</a>
-  </div>
-  <div class="ccard">
-    <h2>Email us</h2>
-    <p>Ask anything, or tell us about your company and the area you cover.</p>
-    <p class="addr"><b>josh@steadywalkthroughs.com</b> <button class="copy" type="button" data-copy="josh@steadywalkthroughs.com">Copy</button></p>
-    <p class="via">Write to us with:</p>
-    <div class="mrow"><a class="mbtn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josh@steadywalkthroughs.com&amp;su=Question%20about%20walkthroughs" target="_blank" rel="noopener">Gmail</a><a class="mbtn" href="https://outlook.live.com/mail/0/deeplink/compose?to=josh@steadywalkthroughs.com&amp;subject=Question%20about%20walkthroughs" target="_blank" rel="noopener">Outlook</a><a class="mbtn" href="mailto:josh@steadywalkthroughs.com?subject=Question%20about%20walkthroughs">Mail app</a></div>
-  </div>
-  <div class="ccard">
-    <h2>Free building list</h2>
-    <p>Email your towns or zip codes and we'll send back 10 office buildings there, with who manages each one. Free, within 2 business days.</p>
-    <p class="via">Ask for your list with:</p>
-    <div class="mrow"><a class="mbtn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=josh@steadywalkthroughs.com&amp;su=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20" target="_blank" rel="noopener">Gmail</a><a class="mbtn" href="https://outlook.live.com/mail/0/deeplink/compose?to=josh@steadywalkthroughs.com&amp;subject=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20" target="_blank" rel="noopener">Outlook</a><a class="mbtn" href="mailto:josh@steadywalkthroughs.com?subject=Free%20building%20list&amp;body=Towns%20or%20zip%20codes%3A%20">Mail app</a></div>
-  </div>
+<p class="lead">Questions about walkthroughs, pricing or your area? Send us a message or book a time to talk.</p>
+<div class="cwrap">
+  <form class="cform" id="cform" action="https://formspree.io/f/xaejpgqy" method="POST">
+    <h2>Send us a message</h2>
+    <div class="row2">
+      <label><span class="lt">Name <i>*</i></span><input id="f-name" name="name" type="text" autocomplete="name" required></label>
+      <label><span class="lt">Email <i>*</i></span><input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label><span class="lt">Company <em>(optional)</em></span><input id="f-company" name="company" type="text" autocomplete="organization"></label>
+    <label><span class="lt">Message</span><textarea id="f-message" name="message" rows="6" placeholder="Tell us about your company and the towns or zip codes you cover."></textarea></label>
+    <label class="opt"><input id="f-optin" name="email_updates" type="checkbox" value="yes"> Send me occasional tips and updates by email. Unsubscribe any time.</label>
+    <input type="hidden" name="_subject" value="New message from the Steady Walkthroughs website">
+    <button class="btn" type="submit">Send message</button>
+    <p class="fnote">We'll reply by email. See our <a href="privacy.html">privacy policy</a>.</p>
+    <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
+  </form>
+  <aside class="cside">
+    <div class="cbox book">
+      <b>Book a 15-minute call</b>
+      <p>Pick a time that works. We'll look at your area, the buildings you want, and whether a pilot fits.</p>
+      <a class="btn" href="https://calendar.app.google/M3rCJ2kThUYxSBHW8" target="_blank" rel="noopener">Pick a time</a>
+    </div>
+    <p class="callnote">Rather talk now? Call <a href="tel:+19788464244">(978) 846-4244</a></p>
+  </aside>
 </div>
 <p class="who"><b>Who you'll talk to.</b> Steady Walkthroughs is a small, owner-run business. The person you talk to is the person responsible for your results.</p>
 </main>
 <footer>
   <div class="wrap foot">
     <a class="logo" href="/" aria-label="Steady Walkthroughs, home"><span class="wm">steady<svg viewBox="0 0 10 16" aria-hidden="true"><path d="M0 16V5a5 5 0 0 1 10 0v11z"/></svg></span><small>Walkthroughs</small></a>
-    <p><a href="mailto:josh@steadywalkthroughs.com">josh@steadywalkthroughs.com</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · © 2026 Steady Walkthroughs</p>
+    <p><a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · © 2026 Steady Walkthroughs</p>
   </div>
 </footer>
 <script>
 {
 for(const b of document.querySelectorAll('.copy'))b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',2000)});
+const f=document.getElementById('cform'),st=document.getElementById('fstatus');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const btn=f.querySelector('button[type=submit]');btn.disabled=true;st.className='fstatus';st.textContent='Sending...';
+  try{
+    if(f.action.includes('FORM_ID'))throw new Error('not connected');
+    const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(!r.ok)throw new Error('failed');
+    f.reset();st.className='fstatus ok';st.textContent='Thanks! Your message was sent. We\'ll reply by email.';
+  }catch(err){
+    st.className='fstatus err';st.textContent=err.message==='not connected'?'Preview only: the form is not connected yet.':'Something went wrong. Please try again, or book a call.';
+  }
+  btn.disabled=false;
+});
 }
 </script>
 </body>
