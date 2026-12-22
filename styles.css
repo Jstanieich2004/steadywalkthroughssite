@@ -380,3 +380,4 @@ footer{background:#EFECE6;color:var(--soft);border-top-color:var(--line)}
 .cbox.plain .mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--ink);font-weight:600;margin:8px 0 0;word-break:break-all}
 @media (max-width:900px){.cwrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}.cform{padding:24px 20px}}
 @media (max-width:900px){.contact h1{margin-top:28px}}
+.callnote{font-size:14.5px;color:var(--soft);padding:0 6px}.callnote a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
