@@ -302,3 +302,39 @@ footer{background:var(--night);color:#B5B5B5;padding:72px 0 40px;border-top:1px 
 .foot:has(> a.logo) > p{justify-self:end;margin:0;max-width:none}
 @media (max-width:600px){.kick{font-size:12px;letter-spacing:.12em}.foot:has(> a.logo){grid-template-columns:1fr}.foot:has(> a.logo) > p{justify-self:start}}
 .sh-top{margin:0;padding:12px 18px;font-size:13px;font-weight:600;color:var(--soft);border-bottom:1px solid var(--line)}
+
+/* Option B: light stone */
+:root{--night:#EFECE6;--night2:#E6E2DA;--soft-bg:#F3F1EC;--line:#E2DED6;--soft:#6B665E;--ink:#211F1C;--muted:#8A847A;--gline:#DDD8CF;--glass:rgba(0,0,0,.04)}
+body{background:#FAF9F6}
+.dark,footer{color:var(--ink)}
+.hero{background:#F7F5F1}
+header.site{background:#F7F5F1;border-bottom-color:var(--line)}
+header.site.solid{background:rgba(247,245,241,.94);border-bottom-color:var(--line)}
+.logo .wm{color:var(--ink)}.logo small{color:var(--soft)}
+.links a,.kick{color:#3A3732}
+.menu summary span{background:var(--ink)}.menu nav a{color:var(--ink)}
+.hero h1 span{color:var(--ink);text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:.12em;text-underline-offset:.12em;text-decoration-skip-ink:none}
+.lead,.fcopy p,.youdo,.bignums span,.plan.dark .per,.final .lead,.cover i,.mock .ph,.calc label,.guar,.facts{color:var(--soft)}
+.youdo b{color:var(--ink)}
+.two-tone.light{color:var(--ink)}.two-tone.light span{color:#A39D93}
+.mut{color:#A39D93}
+.dash{background:#EAE6DF}
+.panel{box-shadow:0 14px 34px rgba(60,50,30,.12)}
+.mock{background:#fff;border-color:var(--line)}
+.mock.list p:not(.ph){background:var(--soft-bg)}
+.btn.ghost{color:var(--ink);border-color:#BDB7AC}
+.calc input[type=range]{background:linear-gradient(90deg,var(--amber) var(--p,25%),#D8D3CA var(--p,25%))}
+.bignums strong{color:var(--ink)}
+.calc label output{color:var(--amber-d)}
+.plan.dark{background:#fff;border:2px solid var(--amber)}
+.plan.dark .pt{color:var(--amber-d)}
+.guar b{color:var(--amber-d)}
+.compare thead th:last-child{background:var(--ink)}
+.card i{background:var(--ink)}
+.cover{background:#2A2826;color:#fff}.cover i{color:#C2BCB2}
+.tip{background:#fff;border-color:var(--line)}
+footer{background:#EFECE6;color:var(--soft);border-top-color:var(--line)}
+.foot b{color:var(--ink)}.copy{border-top-color:var(--line)}.copy a{color:var(--soft)}
+.link{color:var(--ink)}
+.ccard.main{background:#2A2826}
+.mcta{color:#141414}
